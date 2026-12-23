@@ -1,5 +1,9 @@
 # Finite-size verification
 
+The [prescribed positive profile](#prescribed-positive-profile) and the [alternating profile](#alternating-profile) use different detectors and physical clocks.
+
+## Alternating profile
+
 [verify.py](verify.py) builds the [four-site reservoir](../science/reservoir.md) directly from local tensor products. It compares that generator with the path, return and drift formulas in the [convergence proof](../science/convergence.md).
 
 ## Run the checks
@@ -41,3 +45,19 @@ These inequalities cover coherent superpositions as well as mixtures. The code a
 In the reference run, the largest eigenvalue of the first effect was below $`10^{-9}`$. The largest eigenvalue of the second left-hand side was about $`6.559\times10^{-4}`$. Across the 21 path calculations the smallest observed ratio $`\sigma_{\min}^+/\gamma`$ was 1.990024.
 
 The generator checks generally allow absolute errors of $`10^{-11}`$ and the channel checks allow $`10^{-9}`$. Roundoff can vary across linear algebra libraries. The finite calculations check the construction and selected estimates. The all-size mixing guarantee follows from the proof.
+
+## Prescribed positive profile
+
+For the [exact positive wall amplitudes](../science/positive-wall.md), run from the root with Python 3, NumPy, SciPy and mpmath. The third script uses only the standard library. Keep Python assertions enabled.
+
+```sh
+OPENBLAS_NUM_THREADS=1 python3 verification/check_wall.py
+python3 verification/check_precision.py
+python3 verification/check_strings.py
+```
+
+- [Path and channel](check_wall.py) checks the row swap, multiplier and weighted dissipation on eight even lengths through 128 at four infidelities. It builds local operators independently for 2, 4 and 6 qubits at $`\varepsilon=1/11`$, comparing their path action, drift, stationarity, strength and channel with the proof. It propagates the loss observable backwards to cover all initial states and compares selected forward evolutions with the same observable. The six-qubit maximum infidelity at $`8/\gamma`$ working time is about 0.02515934. The physical time is 36 times the working time.
+- [High-precision comparison](check_precision.py) constructs the six path differences by their entries. It subtracts the stationary projector from the exponential and takes the largest eigenvalue of the resulting squared singular-value problem at 65 decimal digits. The alternating and positive signs give 0.000233268789130557 and 0.900937069261 respectively. The positive case is also compared with its commuting spectral expression.
+- [String enumeration](check_strings.py) tests every even length from 2 through 16. The 87,380 inputs give a maximum cleanup drift of −2 on marked strings and at most two probes per string capable of placing a new rightmost mark. It checks that return strings follow the specified route and that each effect preserves all mark positions.
+
+The channel checks allow absolute errors up to 2 times ten to the power −10. The path checks use a looser tolerance of 0.000002 for scaled matrix identities at small infidelity. The finite computations use floating-point arithmetic. The all-length guarantee follows from the [analytic argument](../science/positive-wall.md#completing-returns-and-mixing).
