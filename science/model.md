@@ -21,7 +21,7 @@ The stationary state $`\sigma`$ may be mixed. Its infidelity must satisfy
 Use $`D(\rho,\sigma)=\|\rho-\sigma\|_1/2`$. The mixing time at tolerance $`\delta`$ is
 
 ```math
-t_{\rm mix}(\delta)=\inf\{t\ge0:
+t_{\mathrm{mix}}(\delta)=\inf\{t\ge0:
 \sup_\rho D(T_t(\rho),\sigma)\le\delta\}.
 ```
 
@@ -55,7 +55,7 @@ The choice of unit fixes the clock. Replacing the budget by $`J_0\gt0`$ divides 
 
 ## Theorem
 
-Let $`\tau_R(n,\varepsilon)`$ be the infimum of $`t_{\rm mix}(1/4)`$ over the above generators, with value infinity for an empty class. For every fixed $`R\ge4`$, all sufficiently large even $`n`$, and $`0\lt\varepsilon\le 1/8`$,
+Let $`\tau_R(n,\varepsilon)`$ be the infimum of $`t_{\mathrm{mix}}(1/4)`$ over the above generators, with value infinity for an empty class. For every fixed $`R\ge4`$, all sufficiently large even $`n`$, and $`0\lt\varepsilon\le 1/8`$,
 
 ```math
 \boxed{\displaystyle

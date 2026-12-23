@@ -29,10 +29,10 @@ Keep only generator terms confined to either of the two end intervals of length 
 
 ```math
 \left|\mathrm{tr}\big(E(T_t-\widehat T_t)(\rho)\big)\right|
-\le C q^2. \tag{1}
+\le C q^2.
 ```
 
-Here and below $`a\gt 0`$ is sufficiently small and $`C`$ may change between bounds. The choice of decomposition is fixed throughout this time interval.
+Call this estimate (1). Here and below $`a\gt 0`$ is sufficiently small and $`C`$ may change between bounds. The choice of decomposition is fixed throughout this time interval.
 
 Tracing out the untouched middle turns $`P_+`$ into a fair mixture of the two uniform branches on the ends. Conditional on branch $`s`$, the cut dynamics acts independently at the ends. If $`u_s,v_s`$ are the corresponding left and right flip probabilities, the disagreement probability is
 
@@ -54,7 +54,7 @@ Take a Stinespring isometry $`V`$ for $`T_t`$, with $`Z_1`$ acting on the system
 \|Z_1 V b_s-(-1)^s V b_s\|=2\sqrt{p_s(t)}.
 ```
 
-Adding the two branch estimates gives $`\|V G_- - Z_1 V G_+\|\le Cq`$. Trace distance between pure states is at most the norm distance between their kets, and tracing out the environment contracts it. Using $`Z_1P_+ Z_1=P_-`$ and the purification argument above gives
+Adding the two branch estimates gives $`\|V G_- - Z_1 V G_+\|\le Cq`$. Trace distance between pure states is at most the norm distance between their kets, and tracing out the environment contracts it. Using $`Z_{1}P_{+} Z_{1}=P_{-}`$ and the purification argument above gives
 
 ```math
 \begin{aligned}
@@ -82,10 +82,10 @@ For any fixed range and bounded local strength the usual quasi-locality bound gi
 
 ```math
 \|T_t^*(A)-\widehat T_t^*(A)\|
-\le C e^{-bn},\qquad 0\le t\le an. \tag{2}
+\le C e^{-bn},\qquad 0\le t\le an.
 ```
 
-See [Barthel and Kliesch, Theorem 2](https://arxiv.org/abs/1111.4210) and the [references](../references/README.md). To check the hypotheses, partition each third into blocks of length between the maximum span and twice that span, merging a short remainder. Group terms on the same block or neighboring block pair. Each block meets a bounded number of groups. Each group has bounded induced norm, since the commutator and dissipator norms are bounded by $`2\|h\|`$ and $`2\|L\|^2`$, respectively. The number of groups per distance shell is bounded on the line.
+Call this estimate (2). See [Barthel and Kliesch, Theorem 2](https://arxiv.org/abs/1111.4210) and the [references](../references/README.md). To check the hypotheses, partition each third into blocks of length between the maximum span and twice that span, merging a short remainder. Group terms on the same block or neighboring block pair. Each block meets a bounded number of groups. Each group has bounded induced norm, since the commutator and dissipator norms are bounded by $`2\|h\|`$ and $`2\|L\|^2`$, respectively. The number of groups per distance shell is bounded on the line.
 
 For clarity, the precise cut in (2) follows directly from the same paper's Theorem 1. Duhamel's formula applies the omitted terms to the cut evolution of $`A`$. Terms entirely in the middle annihilate it. Only two boundary groups remain, each a distance $`\Omega(n)`$ in blocks from the endpoint support. Theorem 1 bounds their contributions by $`C e^{vt-c n}`$, and the outer full evolution is contractive. Integrating and choosing $`a`$ small gives (2). This argument keeps the designated supports fixed even if some coefficients vanish.
 
