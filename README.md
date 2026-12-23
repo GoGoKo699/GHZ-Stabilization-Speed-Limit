@@ -15,8 +15,8 @@ This holds on sufficiently long even open chains of $`n`$ qubits, for $`0\lt\var
 
 The [positive wall construction](science/positive-wall.md) attains the same speed when the stationary amplitudes on $`|1^j0^{n-j}\rangle`$ are fixed to $`(1,a,\ldots,a,1)`$ up to normalization, with $`a\gt0`$ and $`a^2=2\varepsilon/[(n-1)(1-\varepsilon)]`$. Every wall position now has nonzero weight. Two local comparisons of neighboring amplitudes feed a common return to the all-zero endpoint.
 
-- [GHZ Ground-State Gap](https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/main/science/signed-path.md) proves why alternating signs on the path Hamiltonian make errors visible to those comparisons.
-- [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/main/science/interval-jumps.md) proves that widening dark jumps alone while keeping the positive path Hamiltonian still costs at least order $`n^2/\varepsilon`$ at fixed range.
+- [GHZ Ground-State Gap](https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/79291654c1efd84b4df68f71728680da3f53ac6b/science/signed-path.md) proves why alternating signs on the path Hamiltonian make errors visible to those comparisons.
+- [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a1c3bd19a85dcf0df26ba5bebede6d256f358795/science/interval-jumps.md) proves that widening dark jumps alone while keeping the positive path Hamiltonian still costs at least order $`n^2/\varepsilon`$ at fixed range.
 - [The full-chain proof here](science/positive-wall.md#entering-the-path-and-return-space) controls recycling and arbitrary inputs, including coherent superpositions outside the path.
 
 ## Why both factors appear

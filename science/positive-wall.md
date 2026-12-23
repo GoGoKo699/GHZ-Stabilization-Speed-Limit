@@ -23,7 +23,7 @@ t_{\rm mix}(1/4)\le 5040\,n/\sqrt{\varepsilon}.
 
 Indeed $`Z=2+(n-1)a^2`$, so the stationary overlap probability with the plus GHZ state is exactly $`1-\varepsilon`$. The [general speed limit](speed-limit.md) therefore gives a matching order for all sufficiently large even lengths. The tolerance $`1/4`$ measures distance to $`\sigma`$ itself.
 
-The [positive ground path](https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/889d03c2cd1b693f83fe09038b719a01c2144446/science/ground-path.md) fixes these amplitudes. Here we change the Hamiltonian while retaining its zero-energy eigenvector. The [signed path estimate](https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/main/science/signed-path.md) controls motion until the first jump. The [interval obstruction](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/main/science/interval-jumps.md) explains why retaining the positive Hamiltonian is costly. This page gives the local implementation and the proof that the full channel mixes.
+The [positive ground path](https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/889d03c2cd1b693f83fe09038b719a01c2144446/science/ground-path.md) fixes these amplitudes. Here we change the Hamiltonian while retaining its zero-energy eigenvector. The [signed path estimate](https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/79291654c1efd84b4df68f71728680da3f53ac6b/science/signed-path.md) controls motion until the first jump. The [interval obstruction](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a1c3bd19a85dcf0df26ba5bebede6d256f358795/science/interval-jumps.md) explains why retaining the positive Hamiltonian is costly. This page gives the local implementation and the proof that the full channel mixes.
 
 ## Two differences feed one return
 
@@ -82,7 +82,7 @@ H_p=B^\dagger S B,\quad K=B^\dagger B,\quad
 A=-iH_p-\gamma K/2,\quad Q=I-\sigma .
 ```
 
-Here is the key estimate from the [signed path proof](https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/main/science/signed-path.md), including its mechanism. Let $`R`$ swap each consecutive pair of rows of $`B`$. The map $`J`$ fixes even coordinates and sends odd $`x_j`$ to $`z_{j-1}+z_{j+1}-x_j`$. Then $`BJ=RB`$ and $`\|(J-I)x\|\le\sqrt2\|Bx\|`$. Put $`U=(B^+)^\dagger`$ using the Moore–Penrose inverse. For $`x\perp d`$, each coordinate of $`Ux`$ is a partial sum of $`x_j u_j/a`$ from the left, by $`B^\dagger U=Q`$. Subtract half the zero total from each partial sum. Cauchy–Schwarz gives $`\|U\|\le\sqrt{nZ}/(2a)\le1/(2\gamma)`$.
+Here is the key estimate from the [signed path proof](https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/79291654c1efd84b4df68f71728680da3f53ac6b/science/signed-path.md), including its mechanism. Let $`R`$ swap each consecutive pair of rows of $`B`$. The map $`J`$ fixes even coordinates and sends odd $`x_j`$ to $`z_{j-1}+z_{j+1}-x_j`$. Then $`BJ=RB`$ and $`\|(J-I)x\|\le\sqrt2\|Bx\|`$. Put $`U=(B^+)^\dagger`$ using the Moore–Penrose inverse. For $`x\perp d`$, each coordinate of $`Ux`$ is a partial sum of $`x_j u_j/a`$ from the left, by $`B^\dagger U=Q`$. Subtract half the zero total from each partial sum. Cauchy–Schwarz gives $`\|U\|\le\sqrt{nZ}/(2a)\le1/(2\gamma)`$.
 
 Since $`RS=-SR`$, the matrix $`L=i\gamma U^\dagger RSU`$ is Hermitian. The antisymmetric part of $`Ux`$ under each pair swap has total squared norm $`\sum_{j\ {\rm odd}}|(Qx)_j|^2/2`$, by taking pair differences. The map $`RS`$ exchanges the symmetric and antisymmetric parts. Consequently $`\|L\|\le\sqrt2\gamma\|U\|\le1/\sqrt2`$. Also $`BU^\dagger=I`$ gives $`\|BL\|\le1/2`$, and $`LH_p=i\gamma QJ`$.
 
@@ -167,7 +167,7 @@ This tends to zero, proving global attraction and uniqueness. At $`k=7`$ it is b
 
 ## What the signs change
 
-For the same target, [dark adjacent-pair jumps with the positive path Hamiltonian](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/f986230ee1bf046e4085e5c0ddca48406f694749/science/boundary-mixing.md) have optimal time of order $`n^3/\varepsilon`$. Even allowing [dark jumps on intervals of fixed length](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/main/science/interval-jumps.md) leaves a lower bound of order $`n^2/\varepsilon`$ if the Hamiltonian preserves the path and restricts to a real multiple of $`K`$ up to a scalar shift. A dark jump annihilates the desired ket. The signed design removes that Hamiltonian restriction. The general two-site optimum remains open.
+For the same target, [dark adjacent-pair jumps with the positive path Hamiltonian](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/f986230ee1bf046e4085e5c0ddca48406f694749/science/boundary-mixing.md) have optimal time of order $`n^3/\varepsilon`$. Even allowing [dark jumps on intervals of fixed length](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a1c3bd19a85dcf0df26ba5bebede6d256f358795/science/interval-jumps.md) leaves a lower bound of order $`n^2/\varepsilon`$ if the Hamiltonian preserves the path and restricts to a real multiple of $`K`$ up to a scalar shift. A dark jump annihilates the desired ket. The signed design removes that Hamiltonian restriction. The general two-site optimum remains open.
 
 ## Six qubits
 
