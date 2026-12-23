@@ -1,0 +1,19 @@
+# GHZ Stabilization Speed Limit
+
+How fast can fixed local Markovian dynamics select one GHZ phase? The worst-input mixing time at trace tolerance 1/4 scales as n divided by the square root of the allowed stationary infidelity, uniformly for sufficiently long even open qubit chains and fixed range at least four. All qubits count toward the target. The lower bound covers arbitrary fixed ranges and mixed steady states. The four-site construction uses coherent motion and irreversible return to an endpoint.
+
+## Scientific routes
+
+- [Overview](README.md) and [scientific guide](science/README.md) give the story.
+- [Model and theorem](science/model.md) defines the unit local strength, the two accuracy parameters and the optimization.
+- [Speed limit](science/speed-limit.md) proves persistence of the wrong phase and the uniform estimate for tiny errors.
+- [Reservoir](science/reservoir.md) lists the microscopic operators, physical time conversion and example.
+- [Convergence](science/convergence.md) proves worst-input mixing and the construction-specific small-tolerance lower bound.
+- [Earlier work](references/README.md) attributes the alternating path and compares prior restrictions. [Bibliography](references/references.bib) gives sources.
+
+## Study and reproduction
+
+- [Study guide](learning/README.md), [30 milestones](learning/MILESTONES.md) and [source bridge](learning/BRIDGE.md) connect Kliesch, Gogolin and Eisert, arXiv:1306.0716v2, to the proof.
+- [Verification guide](verification/README.md) explains how to run [the checks](verification/verify.py).
+
+Keep stationary infidelity distinct from trace-distance mixing tolerance. The two-body optimum and the general optimum when the trace tolerance shrinks remain open here.
