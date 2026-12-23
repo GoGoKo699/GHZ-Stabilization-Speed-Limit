@@ -1,0 +1,30 @@
+# What is inherited and what changes
+
+## The exact-state obstruction and its approximate form
+
+[Ticozzi and Viola](https://arxiv.org/abs/1304.4270), Section VI, show why a fixed interaction neighborhood cannot globally stabilize an exact GHZ phase on arbitrarily large registers. The two uniform strings survive as separate stationary states in the exact case considered here. Their conditional preparation result imposes a restriction on the initial state. Here even the orthogonal GHZ phase must converge.
+
+[Johnson, Ticozzi and Viola](https://arxiv.org/abs/1506.07756), Section 5.4.3 and Remark 8, describe a four-qubit mixed-state family approaching GHZ. [Martin and Sarlette](https://arxiv.org/abs/2306.05070) develop scalable approximate stabilization with auxiliary clock systems or extra levels. Remark 1 of the author preprint discusses the challenge of using only the data qubits. The present theorem charges every site to the target and addresses the speed of attraction in that setting.
+
+## Propagation and relaxation
+
+The local propagation input comes from [Barthel and Kliesch](https://arxiv.org/abs/1111.4210), Theorems 1 and 2. The [educational review](https://arxiv.org/abs/1306.0716v2) gives the Heisenberg-picture framework in Sections 2–4.1. An ordinary propagation bound gives an exponentially small **absolute** error. The [speed-limit proof](../science/speed-limit.md) uses the two uniform inputs, positivity and a local interpolation to bound the specific probability error even below that scale.
+
+[Pocklington and Clerk](https://arxiv.org/abs/2404.03625), Eq. (6), study the relation between relaxation and entanglement of pure stationary states for jumps that are sums of operators on opposite sides of a bipartition. Here jumps may act jointly across a cut, the stationary state may be mixed, and GHZ has Schmidt rank two even across a balanced cut. The relevant resource is distance along the chain.
+
+The principal-eigenvector balance used when centering the jumps is a known stationary population identity. See the [derivation and attribution in Dissipative Locality and Accuracy](https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/science/converse.md). With unrestricted coherent control, the local marginal obstruction vanishes for GHZ on neighborhoods of two or more qubits. The present argument also limits the Hamiltonian range and strength.
+
+## The domain-wall construction
+
+[Verstraete, Wolf and Cirac](https://arxiv.org/abs/0803.1447) use unary clock propagation in dissipative computation. In our reservoir the strings along the path are configurations of the output qubits themselves.
+
+The closest construction is [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization/tree/f986230ee1bf046e4085e5c0ddca48406f694749). Its [alternating state](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/f986230ee1bf046e4085e5c0ddca48406f694749/science/model.md) and [convergence argument](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/f986230ee1bf046e4085e5c0ddca48406f694749/science/convergence.md) supply the weak endpoint couplings, vanishing odd amplitudes and reduction to damped two-dimensional blocks. Local phase conventions change the signs along the path. The adjacent-pair design gives a sufficient time of order $`n\log n+n^2\varepsilon^{-3/2}`$ at fixed tolerance. That estimate leaves room for faster two-body schemes.
+
+Our [return dynamics](../science/reservoir.md) spend extra interaction range to bring detected population to an endpoint with constant overlap. The [convergence argument](../science/convergence.md) controls the rightmost mark, coherent inputs and the probability of completing a return. This provides the matching upper bound at range four.
+
+Two superficially different time scales concern other tasks.
+
+- The [prescribed positive wall profile](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/f986230ee1bf046e4085e5c0ddca48406f694749/science/boundary-mixing.md) fixes both a Hamiltonian and target. Its restriction to individually dark adjacent-pair jumps forces boundary dissipation. Here we optimize over nearby stationary states and their generators.
+- [GHZ Ground-State Gap](https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/889d03c2cd1b693f83fe09038b719a01c2144446/science/bound.md) bounds a Hamiltonian gap relative to its spectral width. The dynamical quantity here is worst-input trace mixing under a local strength budget.
+
+[Bibliography](references.bib) · [Scientific guide](../science/README.md)
