@@ -1,6 +1,20 @@
-# From propagation bounds to phase selection
+# From quantum channels to phase selection
 
-The starting point is Martin Kliesch, Christian Gogolin and Jens Eisert, [*Lieb-Robinson bounds and the simulation of time evolution of local observables in lattice systems*](https://arxiv.org/abs/1306.0716v2), version 2, 18 August 2014. The [review PDF](https://arxiv.org/pdf/1306.0716) gives the open-system setting in Sections 2.1–2.3 and the two propagation theorems in Sections 3 and 4.1. These sections are enough for the connection below.
+Start with Ángel Rivas and Susana F. Huelga, [*Open Quantum Systems: An Introduction*](https://arxiv.org/abs/1104.5242v2), version 2, 9 February 2012. Use the section numbers in this author version. The question connecting the three studies is how an energy eigenvector becomes a stationary state and how long the dynamics need to reach it.
+
+## A generator on six qubits
+
+**Sections 2.1–2.3.** Norms and semigroups let us speak about a whole interval of evolution. For a fixed generator, $`T_{s+t}=T_sT_t`$. A block estimate can therefore be repeated. The norm of the matrix exponential before a jump is an amplitude bound. Squaring it gives a survival probability. For the [six-qubit wall](../science/positive-wall.md#six-qubits) the unrestricted norm is one because the desired state stays fixed. Project off that direction first.
+
+**Sections 4.2–4.3, Theorem 4.4.** A quantum channel contracts the trace norm of differences of states. Projecting a state into the path and return space can remove coherences. If the discarded population is $`f`$, projecting a purification bounds the change in trace distance by $`\sqrt f`$. Applying the same channel to both states keeps the error within this allowance. This is how a proof on ten kets becomes part of a proof for all 64 dimensions. A separate drift bound is needed to make $`f`$ small.
+
+**Section 5.2, Theorem 5.1, Eq. (46).** Absorb each rate by writing $`L_j=\sqrt{\gamma_j}V_j`$. The gain $`L_j\rho L_j^\dagger`$ returns population removed by the loss term. For instance $`L=\sqrt2|00\rangle\langle01|`$ at the left edge moves a mark into the zero endpoint at rate two in working units. Scaling this jump by $`1/6`$ divides its rate by 36. In the [prescribed design](../science/positive-wall.md#two-differences-feed-one-return) every Hamiltonian term is divided by 36 too.
+
+Track the first two cells of $`110100`$. The rewrite $`1101\to0100`$ gives $`010000`$, followed by the left-edge jump to $`000000`$. At $`\varepsilon=1/11`$ this endpoint has target probability $`5/11`$. The gain terms explain why we need the return time even after proving that the first jump happens quickly.
+
+## Supplementary propagation reading
+
+For the lower bound, use Martin Kliesch, Christian Gogolin and Jens Eisert, [*Lieb-Robinson bounds and the simulation of time evolution of local observables in lattice systems*](https://arxiv.org/abs/1306.0716v2), version 2, 18 August 2014. The [review PDF](https://arxiv.org/pdf/1306.0716) gives the open-system setting in Sections 2.1–2.3 and the two propagation theorems in Sections 3 and 4.1. These sections are enough for the connection below.
 
 ## 1. Translate the clock
 

@@ -67,6 +67,10 @@ The constants are independent of both size and accuracy. There is no lower cutof
 - The [lower bound](speed-limit.md) applies at every fixed range and also to odd lengths. It uses only locality, the strength bound and stationarity near the desired phase.
 - The [reservoir](reservoir.md) uses at most four adjacent sites per term on every even chain of length at least four. Its [convergence proof](convergence.md) gives an upper bound of order $`(n/\sqrt{\varepsilon})\log(1/\delta)`$ for $`0\lt\delta\le 1/4`$.
 
+## Fixing the stationary state in advance
+
+One can also demand the normalized wall amplitudes $`(1,a,\ldots,a,1)`$ with $`a^2=2\varepsilon/[(n-1)(1-\varepsilon)]`$ and $`a\gt0`$. This pure target has exactly the allowed infidelity. The same lower bound therefore applies. The [prescribed-state construction](positive-wall.md) gives $`t_{\rm mix}(1/4)\le5040\,n/\sqrt\varepsilon`$ on every even chain of at least two sites, with range at most four. It changes the Hamiltonian as well as the jumps.
+
 The fixed-tolerance theorem leaves open the optimum with only adjacent two-qubit terms. It also leaves open the best general dependence on shrinking $`\delta`$. A spectral gap alone need not control worst-input trace distance for an arbitrary open-system generator.
 
 [Scientific guide](README.md) · [Prior results](../references/README.md)
